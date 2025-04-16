@@ -1,0 +1,1 @@
+**AdventureMod** es un mod para Minecraft (NeoForged) ambientado en un mundo de fantasía medieval llamado **Oseria**, centrado en exploración, combate, misiones y un sistema de habilidades. El jugador encarna a un saqueador de tumbas traicionado que, tras entrar en contacto con un misterioso cristal mágico, comienza un viaje para descubrir su origen y salvar al mundo.
