@@ -27,3 +27,41 @@ src/
 
 Es importante seguir la estructura del proyecto para una mayor organización y la estructura de recursos es estrictamente necesaria seguir ya que minecraft recoge de esa manera especifica los modelos y las texturas.
 
+# Implementación
+texto
+
+## Tratamiento del fichero NBT
+texto
+## Personalización de Minecraft
+texto
+### Bloques
+texto
+### Objetos
+texto
+### Efectos
+texto
+### Comandos
+texto
+
+## Sistema de atributos del jugador
+texto
+
+## Sistema de habilidades Metroidvania
+texto
+
+## Sistema de rama de habilidades
+texto
+
+### Guerrero
+texto
+
+### Cristalizador
+texto
+
+### Guardian
+texto
+
+## Sistema de misiones
+
+# Diseño de texturas y modelos
+texto
