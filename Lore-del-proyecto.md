@@ -26,7 +26,7 @@ Justo en ese momento un terremoto provocado por el surgimiento de cristales, cri
    - Investiga las ruinas.
    - Encuentra una salida.
    - Adéntrate en la cristalización.
-2. Un viejo amigo (50 PX): Ese maldito Kar me las va a pagar, pero me tengo que sacar este cristal del cuerpo cuanto antes. Tendré que hacele una visita... Hace tiempo que no paso por su casa, debería de estar cerca de aquí.
+2. Un viejo amigo (50 PX): Ese maldito Kar me las va a pagar, pero me tengo que sacar este cristal del cuerpo cuanto antes. Tendré que hacerle una visita a ese mago... Hace tiempo que no paso por su casa, debería de estar cerca de aquí.
    - Encuentra la torre.
    - Defiende la torre.
    - Habla con Eron.
