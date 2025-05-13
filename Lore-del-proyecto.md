@@ -52,6 +52,10 @@ Darek llevó toda la información a Senn. El Cristalizador, convencido ya del pe
 
 A partir de este momento, el jugador es libre de decidir qué anomalía investigar a continuación, dando inicio al Acto 2 del juego.
 
+3. **ACTO 2**
+
+
+
 ## Misiones
 1. Ecos del Pasado (50 PX): He recibido una carta de Kar sobre unas antiguas ruinas enanas cerca de las Lanzas de Piedra, eso está demasiado cerca de las tormentas. Espero que merezca la pena...
    - Habla con Kar.
