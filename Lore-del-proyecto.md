@@ -72,6 +72,34 @@ Con las tres anomalías estabilizadas y un conjunto de habilidades completamente
 
 El equilibrio de Oseria pendía de un hilo, y el papel de Darek en estos eventos comenzaba a estar claro: ya no era un simple buscador de tesoros. Era el único capaz de conectar el pasado con el presente… y quizás, de detener el futuro que se avecinaba.
 
+4. **ACTO 3**
+
+Con las anomalías estabilizadas y los fragmentos arcanos en su poder, Darek Thorn regresa a Ithralia, donde Senn continúa su investigación en los archivos del Concilio Arcano. La información recopilada en los templos revela una red oculta de conexiones antiguas: rutas mágicas, construcciones olvidadas y mapas que señalan coordenadas más allá del propio continente.
+
+Entre las piezas más alarmantes destaca la existencia de un segundo continente, oculto al otro lado del mar, llamado Zarethia. Allí, en lo profundo de su territorio central, se halla el Imperio de Kareth-Dûl, una potencia arcana que lleva años utilizando los cristales como armas de manipulación y desestabilización mágica. El plan imperial era claro: debilitar a Oseria desde dentro mediante anomalías inducidas por cristales corruptos, para más tarde lanzar una invasión desde el mar.
+
+Al descubrir esta conspiración, el Concilio y las ciudades aliadas de Oseria inician una movilización urgente hacia las costas orientales. Una flota karethiana ya ha sido avistada más allá de las tormentas, navegando bajo el amparo de una barrera mágica impenetrable. Senn organiza la defensa desde Ithralia mientras Darek lidera una expedición hacia la costa de Vareth, el punto previsto del ataque.
+
+Las fuerzas de Oseria, formadas por clanes enanos, arqueros élficos, hechiceros del Concilio y soldados humanos, se preparan para resistir la invasión. En las playas y acantilados que marcan el límite del continente, se construyen campamentos, barreras mágicas y torres de vigilancia. La batalla por el futuro de Oseria está a punto de comenzar.
+
+Darek, portador de habilidades únicas —teletransporte entre cristales, ruptura de materiales arcanos y doble salto aéreo— se infiltra en una estructura flotante que transporta el Núcleo de Kareth, un artefacto de origen desconocido que canaliza y amplifica el poder de los cristales corrompidos. Su objetivo es evitar que se active.
+
+A medida que Darek se adentra en la estructura, descubre no solo su función destructiva, sino también su potencial: puede alterar los flujos mágicos del mundo entero. En su interior, se encuentra con visiones del pasado y fragmentos del plan imperial. Cuando por fin alcanza la cámara central del Núcleo, debe tomar una decisión que cambiará el destino de Oseria.
+
+El Núcleo de Kareth ofrece a Darek tres caminos, cada uno con consecuencias irreversibles:
+
+- Opción 1: El Dominio del Fragmento
+Darek absorbe el Núcleo, fusionándose con su esencia. Se convierte en un ser de energía pura, capaz de moldear la magia cristalina a voluntad. El poder le otorga una comprensión total de los cristales y sus posibilidades, pero a costa de su humanidad.
+   - Consecuencias: la guerra se gana, pero Darek desaparece como individuo. Nace el Heraldo Cristalino, una figura que algunos consideran una divinidad, y otros una amenaza.
+
+- Opción 2: El Último Guardián
+Darek usa el poder del Núcleo para sellar definitivamente las rutas mágicas entre continentes. Desactiva los cristales como fuente de poder, rompiendo la conexión con Zarethia.
+   - Consecuencias: la amenaza desaparece y los cristales dejan de funcionar. El mundo entra en una nueva era sin magia cristalina. Darek continúa su vida como protector de la nueva era, marcado por las decisiones del pasado.
+
+- Opción 3: El Filo del Olvido
+Darek destruye el Núcleo sin control, liberando una oleada mágica que arrasa con todo a su paso, incluida parte de la costa oseriana.
+   - Consecuencias: el Imperio de Kareth-Dûl es derrotado, pero a un precio catastrófico. Zonas enteras de Oseria quedan devastadas. Darek sobrevive, pero es una figura dividida entre el heroísmo y la culpa.
+
 ## Misiones
 1. Ecos del Pasado (50 PX): He recibido una carta de Kar sobre unas antiguas ruinas enanas cerca de las Lanzas de Piedra, eso está demasiado cerca de las tormentas. Espero que merezca la pena...
    - Habla con Kar.
