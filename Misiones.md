@@ -48,6 +48,68 @@ El tono de Kar debe ser forzadamente amigable. Durante la conversación, mencion
 ### Notas adicionales para desarrollo:
 Esta misión no incluye combate real, pero sí debe generar tensión mediante música, iluminación y scripts ambientales. Es el primer contacto directo del jugador con los cristales verdes y el fenómeno de las visiones.
 
+## Un viejo amigo (150 PX)
+### Descripción:
+_Ese maldito Kar me las va a pagar, pero ahora mismo hay algo más urgente. Este cristal no deja de latir en mi pecho… Siento su energía recorriéndome por dentro. Necesito respuestas, y rápido. Hace años que no veo a Eron, pero si alguien puede explicarme qué me está ocurriendo, es él. Espero que siga vivo… y que no me cierre la puerta en la cara._
+### Pasos de la misión:
+1. Encuentra la torre.
+2. Defiende la torre.
+3. Habla con Eron.
+
+## Guía para el desarrollador:
+1. Encuentra la torre
+- Ubicación: La Torre de Eron se encuentra al borde de una meseta elevada, rodeada de riscos, árboles marchitos y niebla espesa. La zona debe parecer aislada y ligeramente hostil, con el ambiente cambiando gradualmente a medida que el jugador se acerca.
+- Ambientación progresiva: Al salir de las ruinas, se inicia una transición climática: el cielo se oscurece, aparecen nubes densas y comienza a caer una llovizna ligera. Pequeñas grietas cristalinas de color negro empiezan a aparecer en el terreno. A medida que el jugador se acerca a la torre, se notan cambios en la vegetación: hojas apagadas, raíces deformadas, y cristales morados creciendo entre los árboles.
+- Trigger narrativo: Al llegar a la entrada de la torre, se activa un evento ambiental:
+   - Un temblor leve sacude el terreno.
+   - Una grieta en el suelo se abre y emite un resplandor verde intermitente.
+   - Se escuchan chillidos distorsionados desde la grieta.
+- Diseño de entorno: La torre debe ser alta, con una arquitectura de piedra antigua, ventanas con vidrios rotos y una pequeña escalinata de acceso. En el interior se verá luz tenue desde las rendijas.
+2. Defiende la torre
+- Evento: Justo cuando el jugador se aproxima a tocar la puerta de la torre, la grieta cercana explota, liberando criaturas cristalinas (Seran zombies/equeletos con bloques de amatista y partes de armadura) deformadas (entre 3 y 5). Estas criaturas deben parecer artificiales, como si hubieran sido formadas de roca, metal y cristal (verdes y moradas), y deben emitir zumbidos mágicos al acercarse.
+- Combate: El combate no debe ser extremadamente difícil, pero debe obligar al jugador a moverse, esquivar y tener cuidado con el entorno (puede haber rocas que caen, grietas nuevas que se abren, etc.). La torre misma también debe reaccionar: un escudo arcano tenue parpadea en sus muros al recibir impactos de las criaturas.
+- Trigger: Al eliminar a todas las criaturas, el campo se silencia, y la puerta de la torre se abre lentamente con un crujido. Un NPC anciano con túnica gris aparece en la entrada: Eron.
+3. Habla con Eron”
+- Escena dialogada: El jugador entra a la torre. El interior es cálido, repleto de libros, frascos, herramientas mágicas y mapas colgados en las paredes. Eron se muestra sorprendido, preocupado y un poco aliviado al ver a Darek, aunque le regaña por haber tardado tanto. Durante el diálogo, Darek le muestra el cristal. Eron se inquieta y empieza a examinarlo con magia. Su tono cambia a gravedad inmediata.
+- Diálogo esencial: Eron dice frases como:
+> "¿De dónde has sacado esto, Darek? Esto no es un simple cristal. Está vivo."
+
+> "Estos patrones... esta resonancia… Está conectada a algo mucho más antiguo de lo que imaginaba."
+
+> "Has traído algo muy peligroso contigo. No para ti… sino para todos."
+- Cierre de misión: Eron propone investigar el cristal más a fondo, pero antes deberán sellar el brote que ha emergido cerca. Aparece un nuevo marcador de misión que inicia el Acto 1.
+
+### Detalles adicionales para desarrollo:
+Eron debe tener líneas grabadas o texto con expresividad profunda: mezcla de sabiduría, temor y urgencia. El interior de la torre se convierte en un hub seguro, que podrá ser visitado en el futuro para otras misiones. La presencia de los cristales negros/morados en el entorno implica que esta corrupción no es local, sino parte de una red que se expande. El cristal del jugador emite pulsos más fuertes durante los momentos clave (como cuando Eron lo examina).
+
+## Fragmentos de lo Oculto (75 PX)
+### Descripción:
+_Kar me traicionó… pero no huyó sin dejar huellas. Hay restos de campamento hacia el sur, y pienso seguir su rastro antes de que desaparezca del mapa._
+### Pasos de la misión:
+1. Localiza el campamento.
+2. Revisa los objetos abandonados.
+3. Explora el segundo campamento.
+4. Defiéndete del ataque.
+5. Encuentra la nota de Kar.
+### Guía para el desarrollador:
+1. Localiza el campamento
+- Tras el prólogo, el jugador comienza en una zona boscosa al borde de las Lanzas de Piedra. Una pista en el diario de Darek marca que Kar huyó hacia el sur, en dirección a Cátedra. Debe seguir un camino señalizado con antorchas apagadas y pequeños restos (trozos de tela, huellas en el barro, una taza rota).
+- Diseño del entorno: Zona rocosa con árboles dispersos. El primer campamento está destruido: la fogata apagada, mochilas tiradas, un pequeño pergamino rasgado (no legible). Hay un banco de trabajo y una mesa con mapas (decorativos). Se incluye un texto legible: 
+> “Demasiado cerca. Debo moverme antes de que me encuentren.”
+2. Revisa los objetos abandonados
+- El jugador debe interactuar con el contenido del cofre. Hay herramientas rotas, algo de comida y una pieza de armadura con cristales morados incrustados (decorativo). Trigger de avance: al inspeccionar el cofre, se activa una entrada de diario que sugiere que Kar se movió hacia un segundo punto más seguro.
+3. Explora el segundo campamento
+- Más adelante, el jugador encuentra otro campamento en un pequeño claro entre árboles. Aquí el ambiente es más denso y opresivo, con sonidos ambientales más oscuros y una luz tenue. Cristales morados han comenzado a crecer en la corteza de algunos árboles cercanos.
+- Diseño del entorno: La tienda está cerrada, pero al interactuar con ella, se rompe y libera enemigos. Se utilizan zombies con armadura parcial y partículas moradas para simular la corrupción. En el interior de la tienda hay una nota intacta de Kar.
+4. Defiéndete del ataque
+- Cuando el jugador interactúa con la tienda o el cofre, se activa el ataque. Aparecen 3 enemigos: 2 zombies y 1 esqueleto con arco (todos decorados como si portaran los restos del campamento y cristalización parcial).
+- Trigger de combate: al abrir el cofre o acercarse demasiado a la tienda.
+5. Encuentra las notas de Kar
+Las cartas se encuentra en un cofre de madera al lado del saco de dormir. La nota de Kar no menciona a Darek directamente, pero habla de “entregar documentos a un tal Senn” en la ciudad de Cátedra.
+- Texto de la nota (mas o menos):
+> "Los enanos no sabían lo que tenían escondido. Senn pagará bien por esta información, si llego antes de que me alcancen."
+- Trigger final: al recoger la nota, se completa la misión y se desbloquea la siguiente, que guía al jugador a Cátedra.
+
 # Historias secundarias
 texto
 
