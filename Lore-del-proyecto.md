@@ -99,19 +99,3 @@ Darek usa el poder del Núcleo para sellar definitivamente las rutas mágicas en
 - Opción 3: El Filo del Olvido
 Darek destruye el Núcleo sin control, liberando una oleada mágica que arrasa con todo a su paso, incluida parte de la costa oseriana.
    - Consecuencias: el Imperio de Kareth-Dûl es derrotado, pero a un precio catastrófico. Zonas enteras de Oseria quedan devastadas. Darek sobrevive, pero es una figura dividida entre el heroísmo y la culpa.
-
-## Misiones
-1. Ecos del Pasado (50 PX): He recibido una carta de Kar sobre unas antiguas ruinas enanas cerca de las Lanzas de Piedra, eso está demasiado cerca de las tormentas. Espero que merezca la pena...
-   - Habla con Kar.
-   - Investiga las ruinas.
-   - Encuentra una salida.
-   - Adéntrate en la cristalización.
-2. Un viejo amigo (50 PX): Ese maldito Kar me las va a pagar, pero me tengo que sacar este cristal del cuerpo cuanto antes. Tendré que hacerle una visita a ese mago... Hace tiempo que no paso por su casa, debería de estar cerca de aquí.
-   - Encuentra la torre.
-   - Defiende la torre.
-   - Habla con Eron.
-# Historias secundarias
-texto
-
-# Misiones terciarias (tareas, cazas...)
-texto
