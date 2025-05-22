@@ -110,6 +110,49 @@ Las cartas se encuentra en un cofre de madera al lado del saco de dormir. La not
 > "Los enanos no sabían lo que tenían escondido. Senn pagará bien por esta información, si llego antes de que me alcancen."
 - Trigger final: al recoger la nota, se completa la misión y se desbloquea la siguiente, que guía al jugador a Cátedra.
 
+## Entre cúpulas y secretos (75 PX)
+### Descripción visible para el jugador:
+_Kar mencionó a un tal Senn en su nota. Dicen que vive en Cátedra, la ciudad sagrada. Quizás allí encuentre respuestas… o más preguntas._
+### Pasos de la misión:
+1. Llega a Cátedra.
+2. Reúne información sobre Senn.
+3. Encuentra una forma de entrar a su estudio.
+4. Habla con Senn.
+### Guía para el desarrollador:
+1. “Llega a Cátedra”
+- Entorno: Cátedra debe representar una ciudad de conocimiento y fe. Construcciones de piedra blanca, vitrales, campanas lejanas. El distrito exterior está lleno de peregrinos, monjes y comerciantes. En el centro, el Templo del Equilibrio da acceso al distrito académico, donde vive Senn.
+- Evento inicial: Al entrar, se puede activar un efecto ambiental: cambio de música, diálogo interno de Darek como "No venía aquí desde la guerra... Nada ha cambiado, y sin embargo todo se siente distinto.”
+2. “Reúne información sobre Senn” (Esto se modificará, seguramente)
+- El jugador debe hablar con al menos dos NPC clave para avanzar:
+   - Monje del templo: “El Maestro Senn rara vez se deja ver. Pasa días encerrado en su observatorio, al norte del templo.”
+   - Aprendiz nervioso: “Vi algo extraño anoche. Alguien se coló en el observatorio... por los tejados.”
+   - Guardia del claustro: “Sin credenciales no entras en el distrito alto. Lo siento.”
+- Objetivo: Dar al jugador el contexto necesario para que entienda que no podrá entrar legalmente. Esto desbloquea la siguiente etapa de exploración.
+- Trigger de avance: Al recibir dos pistas clave, se marca una zona lateral del templo donde comienza el parkour.
+3. “Encuentra una forma de entrar a su estudio”
+- Aquí se presenta una sección de jugabilidad activa:
+   - Inicio: tras los establos y talleres laterales del templo, hay una carroza destruida que permite subir a los tejados.
+   - Parkour: el jugador debe saltar entre tejados, repisas, cuerdas y balcones. La ruta termina en una cúpula lateral con una ventana rota.
+- Detalles ambientales: cuervos, campanas, vistas al gran vitral del templo. Debe sentirse como una zona secreta y prohibida.
+- Diseño del estudio: Interior polvoriento, con una gran esfera arcana flotando, cristales azules y verdes en vitrinas, libros flotando, planos, herramientas mágicas.
+- Evento: Mientras explora, se activa una defensa automática del estudio: 2–3 enemigos (esqueletos con armaduras encantadas y partículas lilas). Deben representar un sistema mágico antiguo. Tras el combate, Darek empieza a revisar documentos sobre anomalías cristalinas… hasta que lo interrumpen.
+4. “Habla con Senn”
+Evento o diálogo controlado:
+- Senn aparece en la puerta, acompañado por una aprendiza armada. Lanza un hechizo que apaga los sistemas defensivos.
+- Diálogo clave (guia de dialogo):
+
+> Senn (alerta): “¿Cómo entraste aquí?”
+
+> Darek: “Te mencionaron en una carta. Sobre Drak-Nar, y un cristal.”
+
+> Senn (más calmado): “¿Cristal? ¿Dónde está?”
+
+> Darek: “Dentro de mí.”
+
+> Senn (pausa): “…Necesito mostrarte algo. Pero primero, necesito tu ayuda.”
+
+- Resultado: Senn le pide ayuda para encontrar a sus aprendices desaparecidos en las criptas de Cátedra. Darek acepta a cambio de respuestas.
+
 # Historias secundarias
 texto
 
