@@ -421,7 +421,7 @@ _Thane y yo volvemos a Drak-Nar para investigar unas antiguas minas. No sé qué
 - La narrativa debe enganchar para motivar al jugador a seguir explorando las anomalías.
 
 
-# Historias secundarias
+# Misiones secundarias
 Misión: La Balada de las Tormentas
 Desbloqueo: Disponible tras explorar Cátedra y sus alrededores
 Resumen: Un trovador errante habla de una antigua melodía capaz de calmar las tormentas cristalinas. Debo encontrar la partitura perdida para intentar controlar el clima y facilitar mis viajes.
