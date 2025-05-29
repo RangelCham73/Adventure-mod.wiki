@@ -422,7 +422,68 @@ _Thane y yo volvemos a Drak-Nar para investigar unas antiguas minas. No sé qué
 
 
 # Historias secundarias
-texto
+Misión: La Balada de las Tormentas
+Desbloqueo: Disponible tras explorar Cátedra y sus alrededores
+Resumen: Un trovador errante habla de una antigua melodía capaz de calmar las tormentas cristalinas. Debo encontrar la partitura perdida para intentar controlar el clima y facilitar mis viajes.
+
+Misión: El Artefacto de Sombras
+Desbloqueo: Disponible en Cátedra tras varias interacciones con comerciantes
+Resumen: Rumores sobre un artefacto mágico que circula en el mercado negro han llegado a mis oídos. Investigar su procedencia podría revelar secretos valiosos… o peligros inesperados.
+
+Misión: Secretos Bajo Piedra
+Desbloqueo: Hablar con el bibliotecario jefe en la Biblioteca de Cátedra
+Resumen: Ruidos extraños emergen de los sótanos de la biblioteca. Debo adentrarme y descubrir qué amenaza la tranquilidad del saber.
+
+Misión: La Sombra del Mercader
+Desbloqueo: Hablar con un comerciante preocupado en el distrito exterior
+Resumen: Una serie de robos desconciertan a los mercaderes. Una figura misteriosa acecha entre las sombras. Tengo que descubrir quién está detrás.
+
+Misión: El Murmullo del Claustro
+Desbloqueo: Hablar con un monje nervioso en el distrito académico
+Resumen: Documentos sagrados han sido perturbados, y las sospechas apuntan a un sabotaje. Debo encontrar al responsable antes de que cause más daño.
 
 # Misiones terciarias (tareas, cazas...)
-texto
+1. Completar el mapa del tesoro: "La Ruta del Corazón de Oseria"
+Descripción:
+Fragmentos de un antiguo mapa repartidos como botín en mazmorras, recompensa en misiones o muy raramente en mercaderes selectos.
+
+Objetivo:
+Reunir todos los fragmentos para formar el mapa completo y acceder a la misión final del tesoro legendario.
+
+Recompensas:
+Recompensa única legendaria.
+
+Nota:
+Estas misiones son de largo plazo y conectan con la exploración y combate.
+
+2. Carteles de Se Busca: "Caza de Recompensas"
+Descripción:
+Misiones sencillas de asesinato o captura de objetivos específicos, con recompensas en dinero.
+
+Ubicación:
+En casas de caza o cuarteles de guardia de las ciudades principales.
+
+Objetivo:
+Derrotar al objetivo o capturarlo y cobrar la recompensa.
+
+Recompensas:
+Oro.
+
+Nota:
+Permite a los jugadores ganar dinero fácilmente y entrenar combate.
+
+3. Recolección de Coleccionables: Cristales Arcanos
+Descripción:
+Por todo Oseria, en lugares secretos, ruinas, cuevas o bosques, se pueden encontrar fragmentos de cristales arcanos. Estos fragmentos son valiosos para un NPC llamado Maerlin, el Coleccionista Arcano, quien estudia sus propiedades mágicas.
+
+Mecánica:
+El jugador puede entregar los cristales a Maerlin en la ciudad principal (por ejemplo, Cátedra). Al entregar un número determinado de cristales (por ejemplo, 5, 10, 20...), el NPC recompensa a Darek con objetos especiales, dinero o conocimientos (habilidades, mejoras).
+
+Recompensas:
+
+Recompensas progresivas: cada conjunto entregado otorga algo mejor.
+
+Pueden ser: pociones, armas menores, objetos raros, puntos de habilidad, o incluso desbloqueo de lore exclusivo.
+
+Narrativa:
+Maerlin comenta el interés creciente en las anomalías cristalinas y cómo estos fragmentos pueden ayudar a comprenderlas o incluso contrarrestarlas.
