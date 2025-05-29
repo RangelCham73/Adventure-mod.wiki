@@ -258,10 +258,14 @@ _Un aprendiz quedó atrapado en los canales subterráneos de Cátedra. Debo enco
 - Ambiente: Oscuridad, sonidos de goteo, reflejos de agua, luces tenues.  
 - Evento: Darek encuentra la entrada a los canales gracias a una pista dada por un NPC en la ciudad.
 
+---
+
 #### Encuentra y rescata al aprendiz  
 - El jugador debe explorar el laberinto de túneles, resolver un par de pequeños puzles ambientales para avanzar (puertas bloqueadas, palancas, desvíos).  
 - Al encontrar al aprendiz, está herido pero consciente. El jugador debe activar un evento de huida hacia la salida.  
 - Posibilidad de un pequeño encuentro con criaturas cristalizadas o trampas ambientales.
+
+---
 
 ### Notas adicionales para desarrollo:  
 - La atmósfera debe ser claustrofóbica y tensa, usando iluminación y sonido para crear suspense.  
@@ -282,10 +286,14 @@ _Un aprendiz fue asaltado en los barrios bajos. Debo ayudarlo a recuperar sus pe
 - Ambiente: Atmósfera densa, con faroles parpadeantes y ruidos distantes.  
 - Evento: El jugador localiza al aprendiz, que está nervioso y cuenta que le robaron una bolsa con objetos importantes.  
 
+---
+
 #### Recupera sus pertenencias  
 - El jugador debe buscar en varias zonas marcadas (callejones, escondites de ladrones).  
 - Se puede incluir un pequeño encuentro con ladrones o enemigos menores que custodian la bolsa.  
 - Al recuperar la bolsa, se activa el diálogo con el aprendiz que agradece la ayuda y da pistas sobre su siguiente destino.
+
+---
 
 ### Notas adicionales para desarrollo:  
 - El enfoque debe ser más en exploración e inmersión en la ambientación de barrios bajos.  
@@ -307,11 +315,15 @@ _Un aprendiz necesita unos escritos vitales que un bibliotecario terco se niega 
 - Ambiente: Silencio casi absoluto, solo roto por el susurro de las páginas y pasos suaves.  
 - Evento: Darek localiza al bibliotecario, un personaje serio y testarudo.
 
+---
+
 #### Convencer o conseguir los escritos  
 - Opciones para el jugador:  
   - Diálogo persuasivo con el bibliotecario para que entregue los documentos.  
   - Buscar una copia oculta o una forma alternativa de acceder a los escritos (puzle o mini-exploración).  
 - Evento de avance: Una vez obtenidos los escritos, se activa una entrada en el diario.
+
+---
 
 ### Notas adicionales para desarrollo:  
 - El diálogo debe mostrar el carácter estricto del bibliotecario, pero no ser imposible de convencer.  
@@ -333,13 +345,19 @@ _Un aprendiz se perdió mientras estudiaba las aves afectadas por la cristalizac
 - Ambiente: Sonidos naturales mezclados con un leve zumbido misterioso.  
 - Evento: Pistas visuales y auditivas para guiar al jugador (plumas brillantes, ramas rotas).
 
+---
+
 #### Encuentra al aprendiz  
 - El aprendiz está cerca de una anomalía cristalina, nervioso y confundido.  
 - Puede haber un pequeño evento ambiental que refleje la influencia de la cristalización (luces parpadeantes, distorsión del entorno).
 
+---
+
 #### Guía al aprendiz de regreso  
 - El jugador debe escoltar al aprendiz evitando peligros ambientales o criaturas menores afectadas por la cristalización.  
 - Eventualmente, ambos llegan a la entrada de Cátedra, donde termina la misión.
+
+---
 
 ### Notas adicionales para desarrollo:  
 - Fomentar la exploración libre, con un ambiente inmersivo y algo inquietante.  
@@ -364,11 +382,15 @@ _Thane y yo volvemos a Drak-Nar para investigar unas antiguas minas. No sé qué
 - Evento: Diálogo entre Darek y Thane explicando la importancia del lugar y preparando al jugador.  
 - Detalles: Colocar equipo de exploración, recursos y objetos interactuables para ambientar el campamento.
 
+---
+
 #### 2. Explora las minas subterráneas  
 - Diseño: Laberinto de túneles oscuros con cristales brillantes incrustados en las paredes.  
 - Ambientación: Efectos de sonido ambiental con gotas de agua, ecos y ocasionales crujidos.  
 - Mecánicas: Puntos de luz que guían al jugador, con cuevas y salas donde descubrir fragmentos de historia o pequeños secretos opcionales.  
 - Eventos: Activar scripts para efectos visuales de cristalización creciente conforme el jugador avanza.
+
+---
 
 #### 3. Enfrenta al enemigo oculto  
 - Enemigo principal: Arcanista ancestral fusionado con cristales.  
@@ -376,15 +398,21 @@ _Thane y yo volvemos a Drak-Nar para investigar unas antiguas minas. No sé qué
 - Cinemáticas: Al iniciar y terminar la pelea, breves escenas para reforzar la narrativa y tensión.  
 - Detalles: Al morir el enemigo, activar diálogo donde advierte a Darek que esto es solo el principio.
 
+---
+
 #### 4. Escapa de las ruinas en colapso  
 - Gameplay: Sección rápida con obstáculos como rocas que caen, paredes derrumbándose y corredores que se estrechan.  
 - Nueva habilidad: Introducir el dash arcano como mecánica necesaria para escapar.  
 - Ambiente: Música intensa y efectos visuales de polvo, escombros y luz cambiante para crear urgencia.
 
+---
+
 #### 5. Regresa con Senn  
 - Ubicación: Campamento base.  
 - Evento: Diálogo donde Darek comparte sus hallazgos.  
 - Transición: Preparar al jugador para la apertura del Acto 2, con opción a elegir la siguiente anomalía a investigar.
+
+---
 
 ### Notas adicionales para desarrollo:  
 - Esta misión es crucial para introducir la nueva habilidad y la profundidad del lore.  
