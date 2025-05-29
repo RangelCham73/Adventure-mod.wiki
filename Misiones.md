@@ -140,7 +140,7 @@ _Kar me traicionó… pero no huyó sin dejar huellas. Hay restos de campamento 
 - Los cristales morados deben sugerir una variante peligrosa de la corrupción vista anteriormente.
 - La tensión debe construirse lentamente, con ambientación, hasta el combate sorpresa.
 
-## Entre cúpulas y secretos (75 PX)
+## Entre cúpulas y secretos (175 PX)
 
 ### Descripción
 _Kar mencionó a un tal Senn en su nota. Dicen que vive en Cátedra, la ciudad sagrada. Quizás allí encuentre respuestas… o más preguntas._
@@ -197,6 +197,201 @@ _Kar mencionó a un tal Senn en su nota. Dicen que vive en Cátedra, la ciudad s
 - El parkour debe ser fluido, con checkpoints claros y animaciones ambientales que refuercen la sensación de clandestinidad.
 - Los enemigos en el estudio deben tener una IA sencilla pero que refuerce el uso de magia antigua y la corrupción cristalina.
 - Este encuentro sienta las bases para la siguiente misión en las criptas.
+
+## Buscando a los Aprendices (200 PX)
+
+### Descripción
+_La búsqueda de los aprendices desaparecidos de Senn comienza. Deberían haber vuelto esta mañana, pero no están. Senn me pidió ayuda para encontrarlos antes de que sea demasiado tarde._
+
+### Pasos de la misión:
+1. Rastrea a los aprendices desaparecidos.
+2. Marca el progreso de los aprendices encontrados.
+3. Habla con Senn para informar sobre el avance.
+
+### Guía para el desarrollador:
+#### 1. Rastrea a los aprendices desaparecidos
+- Senn, preocupado, estaba escribiendo un salvoconducto para mí mientras esperaba el regreso de sus aprendices. Al no aparecer por la mañana, me pidió ayuda para encontrarlos.
+- Esta etapa es un “hub” o misión global que estará activa mientras el jugador realiza las misiones individuales de cada aprendiz.
+- El juego debe actualizar automáticamente el estado conforme el jugador localice a cada aprendiz.
+- En el HUD o diario debe mostrarse el número de aprendices encontrados (de 0 a 4).
+- Cada aprendiz se ha adentrado en una anomalía cristalina distinta, por lo que su búsqueda llevará a diferentes zonas con efectos ambientales únicos.
+
+---
+
+#### 2. Marca el progreso de los aprendices encontrados
+- Cada vez que el jugador completa la misión individual de un aprendiz, el progreso en esta misión se actualiza.
+- Se pueden usar triggers que desbloqueen indicaciones visuales o narrativas que reflejen el progreso.
+
+---
+
+#### 3. Habla con Senn para informar sobre el avance
+- Cuando se encuentren los cuatro aprendices, se activa un evento para hablar con Senn.
+- Escenario: Sala del observatorio o lugar seguro en Cátedra.
+- Diálogo final (puedes ampliarlo o ajustar):
+
+  > Senn: “He estado escribiendo este salvoconducto para ti mientras los buscabas. Gracias por traerlos de vuelta… aunque lo que he descubierto es preocupante.”
+  
+  > Darek: “¿Qué has descubierto?”
+  
+  > Senn: “Las anomalías cristalinas están más activas que nunca. Ahora necesitamos actuar rápido y con cuidado.”
+
+- Esta conversación desbloquea la siguiente misión, que puede centrarse en la investigación o defensa.
+
+### Notas adicionales para desarrollo:
+- Implementar un sistema de seguimiento claro para que el jugador sepa cuántos aprendices ha encontrado.
+- La misión general debe actuar como contenedor para las misiones individuales de cada aprendiz.
+- Añadir ambientación y pistas visuales en las anomalías cristalinas para reforzar la conexión con cada aprendiz.
+- El diálogo con Senn puede incluir animaciones y cambios de cámara para aumentar la tensión narrativa.
+
+## Ecos en las Profundidades (50 PX)
+
+### Descripción  
+_Un aprendiz quedó atrapado en los canales subterráneos de Cátedra. Debo encontrarlo y ayudarlo a salir de ese laberinto oscuro antes de que las cristalizaciones lo consuman._
+
+### Pasos de la misión:  
+1. Localiza la entrada a los canales subterráneos.  
+2. Encuentra y rescata al aprendiz.  
+
+### Guía para el desarrollador:  
+#### Localiza la entrada  
+- Ubicación: Zona de alcantarillas y canales debajo de la ciudad, con tuberías oxidadas, agua estancada y ecos húmedos.  
+- Ambiente: Oscuridad, sonidos de goteo, reflejos de agua, luces tenues.  
+- Evento: Darek encuentra la entrada a los canales gracias a una pista dada por un NPC en la ciudad.
+
+#### Encuentra y rescata al aprendiz  
+- El jugador debe explorar el laberinto de túneles, resolver un par de pequeños puzles ambientales para avanzar (puertas bloqueadas, palancas, desvíos).  
+- Al encontrar al aprendiz, está herido pero consciente. El jugador debe activar un evento de huida hacia la salida.  
+- Posibilidad de un pequeño encuentro con criaturas cristalizadas o trampas ambientales.
+
+### Notas adicionales para desarrollo:  
+- La atmósfera debe ser claustrofóbica y tensa, usando iluminación y sonido para crear suspense.  
+- La exploración y la sensación de pérdida y urgencia son claves para esta misión.
+
+## Sombras en los Barrios (50 PX)
+
+### Descripción  
+_Un aprendiz fue asaltado en los barrios bajos. Debo ayudarlo a recuperar sus pertenencias antes de que se pierda en la oscuridad de esas calles._
+
+### Pasos de la misión:  
+1. Encuentra al aprendiz en los barrios bajos.  
+2. Recupera sus pertenencias robadas.  
+
+### Guía para el desarrollador:  
+#### Encuentra al aprendiz  
+- Ubicación: Barrios bajos de la ciudad, callejones oscuros, basura y carteles rasgados.  
+- Ambiente: Atmósfera densa, con faroles parpadeantes y ruidos distantes.  
+- Evento: El jugador localiza al aprendiz, que está nervioso y cuenta que le robaron una bolsa con objetos importantes.  
+
+#### Recupera sus pertenencias  
+- El jugador debe buscar en varias zonas marcadas (callejones, escondites de ladrones).  
+- Se puede incluir un pequeño encuentro con ladrones o enemigos menores que custodian la bolsa.  
+- Al recuperar la bolsa, se activa el diálogo con el aprendiz que agradece la ayuda y da pistas sobre su siguiente destino.
+
+### Notas adicionales para desarrollo:  
+- El enfoque debe ser más en exploración e inmersión en la ambientación de barrios bajos.  
+- Evitar combates largos, hacerlos cortos y tácticos.  
+- El aprendiz aporta información clave para continuar con las demás búsquedas.
+
+## Secretos entre Estantes (50 PX)
+
+### Descripción  
+_Un aprendiz necesita unos escritos vitales que un bibliotecario terco se niega a entregar. Debo convencerlo o encontrar otra forma de conseguir esos documentos para avanzar en la investigación._
+
+### Pasos de la misión:  
+1. Encuentra al bibliotecario en la biblioteca de Cátedra.  
+2. Convéncelo o consigue los escritos por otro medio.  
+
+### Guía para el desarrollador:  
+#### Encuentra al bibliotecario  
+- Ubicación: Gran biblioteca de Cátedra, con pasillos altos, estanterías infinitas y luz tenue.  
+- Ambiente: Silencio casi absoluto, solo roto por el susurro de las páginas y pasos suaves.  
+- Evento: Darek localiza al bibliotecario, un personaje serio y testarudo.
+
+#### Convencer o conseguir los escritos  
+- Opciones para el jugador:  
+  - Diálogo persuasivo con el bibliotecario para que entregue los documentos.  
+  - Buscar una copia oculta o una forma alternativa de acceder a los escritos (puzle o mini-exploración).  
+- Evento de avance: Una vez obtenidos los escritos, se activa una entrada en el diario.
+
+### Notas adicionales para desarrollo:  
+- El diálogo debe mostrar el carácter estricto del bibliotecario, pero no ser imposible de convencer.  
+- La misión fomenta la exploración tranquila y el uso de la inteligencia más que el combate.
+
+## Susurros en el Bosque (50 PX)
+
+### Descripción  
+_Un aprendiz se perdió mientras estudiaba las aves afectadas por la cristalización en el bosque cercano. Debo encontrarlo y llevarlo de vuelta a salvo._
+
+### Pasos de la misión:  
+1. Explora el bosque en busca del aprendiz.  
+2. Encuentra al aprendiz cerca de una anomalía cristalina.  
+3. Guíalo de regreso a Cátedra.
+
+### Guía para el desarrollador:  
+#### Explora el bosque  
+- Ubicación: Bosque cercano a Cátedra, con árboles altos, vegetación densa y señales de cristalización (hojas con brillo púrpura, cristales pequeños en el suelo).  
+- Ambiente: Sonidos naturales mezclados con un leve zumbido misterioso.  
+- Evento: Pistas visuales y auditivas para guiar al jugador (plumas brillantes, ramas rotas).
+
+#### Encuentra al aprendiz  
+- El aprendiz está cerca de una anomalía cristalina, nervioso y confundido.  
+- Puede haber un pequeño evento ambiental que refleje la influencia de la cristalización (luces parpadeantes, distorsión del entorno).
+
+#### Guía al aprendiz de regreso  
+- El jugador debe escoltar al aprendiz evitando peligros ambientales o criaturas menores afectadas por la cristalización.  
+- Eventualmente, ambos llegan a la entrada de Cátedra, donde termina la misión.
+
+### Notas adicionales para desarrollo:  
+- Fomentar la exploración libre, con un ambiente inmersivo y algo inquietante.  
+- No incluir combates importantes, pero sí crear tensión con sonidos y efectos visuales.
+
+## El Corazón de Drak-Nar (200 PX)
+
+### Descripción  
+_Thane y yo volvemos a Drak-Nar para investigar unas antiguas minas. No sé qué nos espera ahí abajo, pero debo estar preparado._
+
+### Pasos de la misión:  
+1. Llega a Drak-Nar y monta el campamento.  
+2. Explora las minas subterráneas.  
+3. Enfrenta al enemigo oculto.  
+4. Escapa de las ruinas en colapso.  
+5. Regresa con Senn.
+
+### Guía para el desarrollador:  
+#### 1. Llega a Drak-Nar y monta el campamento  
+- Ubicación: Entrada a las montañas Lanzas de Piedra, cerca del antiguo campamento.  
+- Ambientación: Día nublado, niebla baja, fogata encendida y tiendas improvisadas.  
+- Evento: Diálogo entre Darek y Thane explicando la importancia del lugar y preparando al jugador.  
+- Detalles: Colocar equipo de exploración, recursos y objetos interactuables para ambientar el campamento.
+
+#### 2. Explora las minas subterráneas  
+- Diseño: Laberinto de túneles oscuros con cristales brillantes incrustados en las paredes.  
+- Ambientación: Efectos de sonido ambiental con gotas de agua, ecos y ocasionales crujidos.  
+- Mecánicas: Puntos de luz que guían al jugador, con cuevas y salas donde descubrir fragmentos de historia o pequeños secretos opcionales.  
+- Eventos: Activar scripts para efectos visuales de cristalización creciente conforme el jugador avanza.
+
+#### 3. Enfrenta al enemigo oculto  
+- Enemigo principal: Arcanista ancestral fusionado con cristales.  
+- Combate: Multietapa con ataques de energía cristalina, zonas que el jugador debe evitar, y momentos para contraatacar.  
+- Cinemáticas: Al iniciar y terminar la pelea, breves escenas para reforzar la narrativa y tensión.  
+- Detalles: Al morir el enemigo, activar diálogo donde advierte a Darek que esto es solo el principio.
+
+#### 4. Escapa de las ruinas en colapso  
+- Gameplay: Sección rápida con obstáculos como rocas que caen, paredes derrumbándose y corredores que se estrechan.  
+- Nueva habilidad: Introducir el dash arcano como mecánica necesaria para escapar.  
+- Ambiente: Música intensa y efectos visuales de polvo, escombros y luz cambiante para crear urgencia.
+
+#### 5. Regresa con Senn  
+- Ubicación: Campamento base.  
+- Evento: Diálogo donde Darek comparte sus hallazgos.  
+- Transición: Preparar al jugador para la apertura del Acto 2, con opción a elegir la siguiente anomalía a investigar.
+
+### Notas adicionales para desarrollo:  
+- Esta misión es crucial para introducir la nueva habilidad y la profundidad del lore.  
+- La atmósfera debe ser opresiva y misteriosa, con progresión visual del entorno que muestre deterioro y peligro.  
+- Se recomienda usar música dinámica que aumente tensión en combate y escape.  
+- La narrativa debe enganchar para motivar al jugador a seguir explorando las anomalías.
+
 
 # Historias secundarias
 texto
