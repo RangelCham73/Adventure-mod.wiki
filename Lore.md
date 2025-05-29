@@ -99,3 +99,8 @@ Darek usa el poder del Núcleo para sellar definitivamente las rutas mágicas en
 - Opción 3: El Filo del Olvido
 Darek destruye el Núcleo sin control, liberando una oleada mágica que arrasa con todo a su paso, incluida parte de la costa oseriana.
    - Consecuencias: el Imperio de Kareth-Dûl es derrotado, pero a un precio catastrófico. Zonas enteras de Oseria quedan devastadas. Darek sobrevive, pero es una figura dividida entre el heroísmo y la culpa.
+
+# Historias secundarias
+## Trama de Eron
+
+## Trama de Kar
